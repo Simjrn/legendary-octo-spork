@@ -1,6 +1,15 @@
 import streamlit as st
 import json
 
+
+def render_question(question, content):
+    if question == 'text' or 'notes':
+        st.markdown(content)
+    else:
+        st.text(content)
+
+
+
 if st.query_params.get("course") == "vot-en" and "lesson" in st.query_params:
     lesson = st.query_params.get("lesson")
     with open("Vot-en/course.json", encoding="utf-8") as f:
@@ -20,7 +29,7 @@ if st.query_params.get("course") == "vot-en" and "lesson" in st.query_params:
                     pass
                 else:
                     with tabs[q_counter]:
-                        st.write(f"{q} - {q_contents}")
+                        render_question(q, q_contents)
                         q_counter = q_counter + 1
 elif st.query_params.get("course") == "vot-en":
     with open("Vot-en/course.json", encoding="utf-8") as f:
