@@ -1,1 +1,10 @@
-
+{
+  "1": {
+  "title": "Hello!",
+  "text": "Tony: Tere!",
+  "words": {"Tere":"Hello/👋", "Üvvä ohtõgoa":"good night/🌃"},
+  "grammar": {"_____", ["üvvä", "ohtõgoa", "*tere"],
+  "truefalse": {"Tony starts by saying good night":"false"},
+  "translate": {"Hello":"tere"}
+  }
+}
