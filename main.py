@@ -14,7 +14,7 @@ def render_question(question, content):
             with col2:
                 st.write(right)
     else:
-        st.text(content)
+        st.write(content)
 
 
 
