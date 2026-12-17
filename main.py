@@ -13,4 +13,4 @@ elif st.query_params.get("course") == "vot-en" and "lesson" in st.query_params:
         for lesson_id, lesson in course.items():
             st.header(f"lesson {lesson_id}: {lesson['title']}")
             for q, q_contents in lesson:
-                st.write(q+q_contents
+                st.write(q+q_contents)
