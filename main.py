@@ -7,9 +7,8 @@ if "course" in st.query_params:
       course = course.read()
       course = json.loads(course)
       st.write(course)
-      for item in course:
-        for lesson in item:
-          st.write(lesson)
-          text, words, truefalse, grammar, translate = st.tabs(["Text", "Words", "True or false?", "Grammar", "Translation"])
-          with text:
-            st.write(lesson["text"])
+      for lesson in course:
+        st.write(lesson)
+        text, words, truefalse, grammar, translate = st.tabs(["Text", "Words", "True or false?", "Grammar", "Translation"])
+        with text:
+          st.write(lesson["text"])
