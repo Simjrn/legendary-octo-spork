@@ -7,8 +7,8 @@ if st.query_params.get("course") == "vot-en" and "lesson" in st.query_params:
         course = json.load(f)
         for lesson_id, lesson in course.items():
             st.header(f"lesson {lesson_id}: {lesson['title']}")
-            for q, q_contents in lesson:
-                st.write(q+q_contents)
+            for q in lesson:
+                st.write(q)
 elif st.query_params.get("course") == "vot-en":
     with open("Vot-en/course.json", encoding="utf-8") as f:
         course = json.load(f)
