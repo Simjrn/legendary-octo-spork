@@ -3,9 +3,10 @@ import json
 
 
 def render_question(question, content):
+    st.write(question)
     if question == 'text' or 'notes':
         st.markdown(content)
-    elif question == 'words':
+    elif question == "words":
         col1, col2 = st.columns()
         for left, right in content.items():   
             with col1:
