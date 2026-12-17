@@ -14,8 +14,11 @@ if st.query_params.get("course") == "vot-en" and "lesson" in st.query_params:
             num_tabs = q_counter - 1
             tab_titles = [f"{i + 1}" for i in range(num_tabs)]
             tabs = st.tabs(tab_titles)
-            with tabs[0]:
-                st.write("hh")
+            q_counter = 0
+            for q, q_contents in lesson.items():
+                with tab[q_counter]:
+                    st.write(f"{q} - {q_contents}")
+                q_counter = q_counter + 1
 elif st.query_params.get("course") == "vot-en":
     with open("Vot-en/course.json", encoding="utf-8") as f:
         course = json.load(f)
