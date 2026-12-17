@@ -16,7 +16,7 @@ if st.query_params.get("course") == "vot-en" and "lesson" in st.query_params:
             tabs = st.tabs(tab_titles)
             q_counter = 0
             for q, q_contents in lesson.items():
-                with tab[q_counter]:
+                with tabs[q_counter]:
                     st.write(f"{q} - {q_contents}")
                 q_counter = q_counter + 1
 elif st.query_params.get("course") == "vot-en":
