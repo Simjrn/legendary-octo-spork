@@ -6,5 +6,6 @@ if "course" in st.query_params:
     with open("Vot-en/course.json", encoding="utf-8") as course:
       course = course.read()
       course = json.loads(course)
+      st.write(course)
       for item in course:
         st.write(item)
