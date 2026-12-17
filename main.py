@@ -5,6 +5,13 @@ import json
 def render_question(question, content):
     if question == 'text' or 'notes':
         st.markdown(content)
+    elif question == 'words':
+        col1, col2 = st.columns()
+        for left, right in content.items():   
+            with col1:
+                st.write(left)
+            with col2:
+                st.write(right)
     else:
         st.text(content)
 
