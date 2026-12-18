@@ -6,7 +6,7 @@
   "match": {"Tere":"👋", "Üvvä ohtõgoa":"🌃", "üvvä üüte":"🎑"},
   "notes": "# Header",
   "gapfill": [{"_____": ["üvvä", "ohtõgoa", "tere", "tere"]}, {"____ Petteri": ["üvvä päivää", "miä", "ṏõd", "üvvä päivää"]}],
-  "truefalse": {"Tony starts by saying good night":"false"},
-  "translate": {"Hello":"tere"}
+  "truefalse": [{"Tony starts by saying good night":"false"}],
+  "translate": [{"Hello":"tere"}]
   }
 }
