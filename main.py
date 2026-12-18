@@ -4,7 +4,7 @@ import json
 
 def render_question(question, content):
     st.write(question)
-    if question == 'text' or 'notes':
+    if question == 'text' or question == 'notes':
         st.markdown(content)
     elif question == "words":
         for left, right in content.items():
