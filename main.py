@@ -22,8 +22,8 @@ def render_question(question, content):
         options = []
         for ans, q in content.items():
             options.append(ans)
-            original_items.append({'header' : q, items : []})
-        original_items.append({'header' : 'Options', items : options})
+            original_items.append({'header' : q, 'items' : []})
+        original_items.append({'header' : 'Options', 'items' : options})
         sorted_items = sort_items(original_items, multi_containers=True)
     else:
         st.write(content)
