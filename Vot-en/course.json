@@ -5,7 +5,7 @@
   "words": {"Tere":"Hello", "Üvvä omnikkoa":"good morning", "üvvä päivää":"good day", "üvvä ohtõgoa":"good evening", "üvvä üüte":"good night"},
   "match": {"Tere":"👋", "Üvvä ohtõgoa":"🌃", "üvvä üüte":"🎑"},
   "notes": "# Header",
-  "gapfill": {"_____": ["üvvä", "ohtõgoa", "tere", "tere"]},
+  "gapfill": [{"_____": ["üvvä", "ohtõgoa", "tere", "tere"]}, {"____ Petteri": ["üvvä päivää", "miä", ṏõd", "üvvä päivää"}],
   "truefalse": {"Tony starts by saying good night":"false"},
   "translate": {"Hello":"tere"}
   }
