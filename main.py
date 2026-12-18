@@ -8,8 +8,9 @@ def render_question(question, content):
         st.markdown(content)
     elif question == "words":
         for left, right in content.items():
-            st.write(left)
             col1, col2 = st.columns(2)
+            col1 = col1.container(border=True)
+            col2 = col2.container(border=True)
             for left, right in content.items():   
                 with col1:
                     st.write(left)
