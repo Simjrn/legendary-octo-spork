@@ -46,7 +46,7 @@ elif st.query_params.get("course") == "vot-en":
         st.button(f"Lesson {lesson_id}: {lesson['title']}", width="stretch")
 else:
     st.header("Welcome to Learn Votic!")
-    course = st.select_box("Choose a course:", ["Votic from English"])
+    course = st.selectbox("Choose a course:", ["Votic from English"])
     courses = {"Votic from English":"vot-en"}
     course = courses[course]
     st.markdown(
