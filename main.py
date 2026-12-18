@@ -13,8 +13,10 @@ def render_question(question, content):
         for left, right in content.items():   
             with col1:
                 st.write(left)
+                st.divider()
             with col2:
                 st.write(right)
+                st.divider()
     else:
         st.write(content)
 
