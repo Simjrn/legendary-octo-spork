@@ -7,15 +7,14 @@ def render_question(question, content):
     if question == 'text' or question == 'notes':
         st.markdown(content)
     elif question == "words":
-        for left, right in content.items():
-            col1, col2 = st.columns(2)
-            col1 = col1.container(border=True)
-            col2 = col2.container(border=True)
-            for left, right in content.items():   
-                with col1:
-                    st.write(left)
-                with col2:
-                    st.write(right)
+        col1, col2 = st.columns(2)
+        col1 = col1.container(border=True)
+        col2 = col2.container(border=True)
+        for left, right in content.items():   
+            with col1:
+                st.write(left)
+            with col2:
+                st.write(right)
     else:
         st.write(content)
 
