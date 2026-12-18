@@ -18,12 +18,13 @@ def render_question(question, content):
                 st.write(right)
                 st.divider()
     elif question == "match":
-        cols = st.columns(len(content))
-        counter = 0
+        original_items = []
+        options = []
         for ans, q in content.items():
-            with cols[counter]:
-                st.header(q)
-            counter = counter + 1
+            options.append(ans)
+            original_items.append({'header' : q, items : [])
+        original_items.append({'header' : 'Options', items : options})
+        sorted_items = sort_items(original_items, multi_containers=True)
     else:
         st.write(content)
 
