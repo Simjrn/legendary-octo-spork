@@ -20,7 +20,7 @@ def render_question(question, content):
     elif question == "match":
         cols = st.columns(len(content))
         counter = 0
-        for ans, q in content:
+        for ans, q in content.items():
             with cols[counter]:
                 st.header(q)
             counter = counter + 1
