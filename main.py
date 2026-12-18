@@ -29,8 +29,8 @@ def render_question(question, content):
         st.write(sorted_items)
         counter = 0
         for item in sorted_items:
-            if st.button("Submit"):
-                if item[items] == content[counter]:
+            if st.button("Submit", key="submit"):
+                if item['items'] == content[counter]:
                     st.succes("Correct!")
     else:
         st.write(content)
