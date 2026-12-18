@@ -9,7 +9,7 @@ def render_question(question, content):
     elif question == "words":
         for left, right in content.items():
             st.write(left)
-            col1, col2 = st.columns()
+            col1, col2 = st.columns(2)
             for left, right in content.items():   
                 with col1:
                     st.write(left)
