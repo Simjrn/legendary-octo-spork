@@ -43,14 +43,18 @@ elif st.query_params.get("course") == "vot-en":
     with open("Vot-en/course.json", encoding="utf-8") as f:
         course = json.load(f)
     for lesson_id, lesson in course.items():
-        st.button(f"Lesson {lesson_id}: {lesson['title']}", width="stretch")
+        st.markdown(
+        f'<a href="/?course=vot-en&lesson={lesson_id}" target="_self">Lesson {lesson_id}: {lesson['title']}</a>',
+        unsafe_allow_html=True,
+        )
+
 else:
     st.header("Welcome to Learn Votic!")
     course = st.selectbox("Choose a course:", ["Votic from English"])
     courses = {"Votic from English":"vot-en"}
     course = courses[course]
     st.markdown(
-    f'<a href="/?course={course}" target="_self">Open in same tab</a>',
+    f'<a href="/?course={course}" target="_self">Start learning!</a>',
     unsafe_allow_html=True,
     )
 
